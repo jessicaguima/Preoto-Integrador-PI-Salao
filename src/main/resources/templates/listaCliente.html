@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <title>Lista de Cliente</title>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="stylesheet" th:href="@{/bootstrap/css/bootstrap.min.css}"/>        
+        <link th:href="@{/css/}+${css}+'.css'" rel="stylesheet" type="text/css"/>       
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-lg py-3 navega">
+            <div class="container">
+                <div class="d-flex gap-4">
+                    <a th:href="@{/selecao}" class="nav">Seleção de Tarefas</a>                     
+                </div>                
+            </div>                      
+        </nav>
+        <div class="container mt-5 border border-2 bordaLista">
+            <div class="col-lg-12">
+                <h2 class="text-center titulo">Clientes</h2>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th class="tituloTabela" scope="col">ID</th>
+                            <th class="tituloTabela" scope="col">Nome do Cliente</th>
+                            <th class="tituloTabela" scope="col">Idade</th>
+                            <th class="tituloTabela" scope="col">Telefone</th>
+                            <th class="tituloTabela" scope="col">Agendamento</th>
+                            <th class="tituloTabela" scope="col">Atualizar Dados</th>
+                            <th class="tituloTabela" scope="col">Excluir Cliente</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr th:each="cliente : ${listaClientes}">
+                            <td th:text="${cliente.id}"></td>
+                            <td th:text="${cliente.nome}"></td>
+                            <td th:text="${cliente.idade}"></td>
+                            <td th:text="${cliente.telefone}"></td>                            
+
+                            <td>
+                                <a th:href="@{'/novoAgendamento?codigo=' + ${cliente.id}}" class="btn botaoAgendar">Agendar</a>
+                                <a th:href="@{'/agendamentos?codigo=' + ${cliente.id}}" class="btn botaoAgendamentos">Agendamentos</a>
+                            </td>
+                            <td>                                
+                                <a th:href="@{/atualizarCliente/{id}(id=${cliente.id})}" class="btn botaoAtualizar">Atualizar</a>
+                            </td>
+                            <td>
+                                <a th:href="@{'/excluir?codigo=' + ${cliente.id}}" class="btn botaoExcluir">Excluir Cliente</a>
+                            </td>
+                        </tr>
+                    </tbody>  
+                </table>
+            </div>
+        </div>
+        <script th:src="@{/bootstrap/js/bootstrap.min.js}"></script>
+    </body>
+</html>

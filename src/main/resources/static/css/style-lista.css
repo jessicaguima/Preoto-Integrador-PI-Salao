@@ -1,0 +1,69 @@
+.navega {
+    background-color: #F8BCD2 !important;    
+}
+
+.nav{
+    color: white !important;
+    font-weight: bold !important;
+    text-decoration: none !important;
+}
+
+.bordaLista{
+    border-radius: 30px !important;
+    border-color: #F8BCD2 !important;
+}
+
+.titulo{
+    color: #F8BCD2;
+    text-shadow: 
+        1px 1px 0 #000,
+        -1px -1px 0 #000,
+        1px -1px 0 #000,
+        -1px 1px 0 #000;
+}
+
+.tituloTabela{
+    color: #F8BCD2 !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: #f5eddd !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) {
+    background-color: #f8f9fa !important;
+}
+
+/* Garantir que funcione em todas as células */
+.table-striped > tbody > tr:nth-of-type(odd) > td,
+.table-striped > tbody > tr:nth-of-type(odd) > th {
+    background-color: inherit !important;
+}
+
+.botaoAgendar{
+    background-color: #F8BCD2 !important;
+    color: white !important;
+    border: none !important;
+    font-weight: bold !important;
+}
+
+.botaoAgendamentos{
+    background-color: #dee8ff !important;
+    color: white !important;
+    border: none !important;
+    font-weight: bold !important;
+}
+
+.botaoAtualizar{
+    background-color: #debaff !important;
+    color: white !important;
+    border: none !important;
+    font-weight: bold !important;
+}
+
+.botaoExcluir{
+    background-color: #ff6666 !important;
+    color: white !important;
+    border: none !important;
+    font-weight: bold !important;
+}

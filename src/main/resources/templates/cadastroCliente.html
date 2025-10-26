@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <title>Cadastro de Clientes</title>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="stylesheet" th:href="@{/bootstrap/css/bootstrap.min.css}"/>
+        <link th:href="@{/css/}+${css}+'.css'" rel="stylesheet" type="text/css"/>
+    </head>
+    <body>
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col-md-8">
+                    <h3 class="text-center titulo">Cadastro do Cliente</h3>
+                    <form th:object="${cliente}" th:action="@{/cadastroCliente}" method="POST" id="clienteForm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Nome do Cliente" id="nomeCliente" th:field="*{nome}"/>
+                            <span class="text-danger" th:if="${#fields.hasErrors('nome')}" th:errors="*{nome}"></span>
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Idade" id="idadeCliente" th:field="*{idade}"/>
+                            <span class="text-danger" th:if="${#fields.hasErrors('idade')}" th:errors="*{idade}"></span>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control" placeholder="Telefone (00)0000-0000" id="telefoneCliente" th:field="*{telefone}"/>
+                            <span class="text-danger" th:if="${#fields.hasErrors('telefone')}" th:errors="*{telefone}"></span>
+                        </div>
+                        <div class="text-end">
+                            <button type="submit" class="btn botaoCadastrar">Cadastrar</button>
+                            <a th:href="@{/selecao}" class="btn botaoCancelar">Cancelar</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <script th:src="@{/js/validacao-cliente.js}"></script>
+        <script th:src="@{/bootstrap/js/bootstrap.min.js}"></script>
+    </body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <title>Atualização Cliente</title>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="stylesheet" th:href="@{/bootstrap/css/bootstrap.min.css}"/>
+        <link th:href="@{/css/}+${css}+'.css'" rel="stylesheet" type="text/css"/>
+    </head>
+    <body>
+        <div class="container mt-5">
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-header tituloFundo">
+                            <h3 class="text-center titulo">Atualizar Cliente</h3>
+                        </div>
+                        <div class="card-body">
+                            <form th:object="${cliente}" th:action="@{/atualizarCliente}" method="POST">
+                                <input type="hidden" th:field="*{id}" />                                                                
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Nome do Cliente" id="nomeCliente" th:field="*{nome}"/>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Idade" id="idadeCliente" th:field="*{idade}"/>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="tel" class="form-control" placeholder="Telefone (00)0000-0000" id="telefoneCliente" th:field="*{telefone}"/>
+                                </div>                                                             
+                                <div class="mb-3 text-end">
+                                    <button type="submit" class="btn botaoAtualizar col-3">Atualizar</button>
+                                    <a th:href="@{/listaCliente}" class="btn botaoVoltar">Voltar</a>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

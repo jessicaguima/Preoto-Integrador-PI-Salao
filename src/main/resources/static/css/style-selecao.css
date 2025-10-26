@@ -1,0 +1,21 @@
+.botao {
+    background-color: #F8BCD2;
+    color: white;
+    border: none;
+    font-weight: bold;
+    transition: transform 0.3s ease;    
+}
+.botao:hover{
+    transform: scale(1.05);
+    background-color: #F8BCD2;
+    color: white;    
+}
+
+.titulo {
+    color:#F8BCD2;
+    text-shadow: 
+        1px 1px 0 #000,
+        -1px -1px 0 #000,
+        1px -1px 0 #000,
+        -1px 1px 0 #000;
+}

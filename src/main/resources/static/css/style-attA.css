@@ -1,0 +1,42 @@
+.titulo {
+    color:#F8BCD2;
+    text-shadow: 
+        1px 1px 0 #000,
+        -1px -1px 0 #000,
+        1px -1px 0 #000,
+        -1px 1px 0 #000;
+}
+
+.tituloFundo {
+    background-color: #f5eddd !important;
+}
+
+.botaoAtualizar{
+    background-color: #F8BCD2 !important;
+    padding: 10px !important;
+    color: white !important;
+    border: none !important;
+    font-weight: bold !important;
+    margin: 5px !important;
+    transition: transform 0.3s ease !important;
+}
+
+.botaoAtualizar:hover{
+    transform: scale(1.05) !important;
+    background-color: #F8BCD2 !important;
+    color: white !important;
+}
+
+.botaoVoltar{
+    background-color: #F8BCD2 !important;
+    color: white !important;
+    border: none !important;
+    font-weight: bold !important;
+    transition: transform 0.3s ease !important;
+}
+
+.botaoVoltar:hover{
+    transform: scale(1.05) !important;
+    background-color: red !important;
+    color: white !important;
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <title>Seleção de Serviços</title>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="stylesheet" th:href="@{/bootstrap/css/bootstrap.min.css}"/>
+        <link th:href="@{/css/}+${css}+'.css'" rel="stylesheet" type="text/css"/>
+    </head>
+    <body>
+        <div class="container mt-5">
+        <h1 class="text-center titulo">Seleção do Sistema</h1>
+        <div class="text-center">
+            <div class="py-3">
+                <a th:href="@{/cadastroCliente}" class="btn botao">Cadastro do Cliente</a>
+            </div>            
+            <div class="py-3">
+                <a th:href="@{/listaCliente}" class="btn  botao">Lista dos Agendamentos</a>
+            </div>          
+        </div>
+    </div>    
+    </body>
+</html>
